@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Portada/portada.png)  
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S00/Portada/Portada.png)  
 
 # Sesión 0: Presentación
 
