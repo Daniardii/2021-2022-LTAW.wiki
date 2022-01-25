@@ -16,11 +16,6 @@
 
 # Estudiantes
 
-
-TODO
-
-# Evaluación
-
 TODO
 
 # Cursos anteriores
