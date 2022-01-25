@@ -14,6 +14,7 @@
 * [Organización de las clases](#organizaci%C3%B3n-de-las-clases)  
 * [Evaluación](#evaluaci%C3%B3n)  
 * [Actividades a realizar en esta sesión](#actividades-a-realizar-en-esta-sesi%C3%B3n)  
+* [Autor](#autor)  
 
 
 ## Introducción
