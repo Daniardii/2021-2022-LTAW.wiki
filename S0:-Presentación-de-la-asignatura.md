@@ -56,37 +56,39 @@ En estas sesiones se presentarán los conceptos teóricos necesarios, pero de un
  
 ### Sesiones de Práctica
 
-En las sesiones de prácticas se proponen varios retos. Se proporcionan ejemplos básicos a partir de los cuales se deben extender para crear la aplicación web pedida. Estas sesiones comienzan por la letra **L**. Esto es lo que haremos:
+En las sesiones de prácticas se proponen varios retos. Se proporcionan ejemplos básicos a partir de los cuales se deben extender para crear la aplicación web pedida. En muchas de las sesiones se explican lo básico al comienzo de las clases y se deja el resto del **tiempo** para **trabajar en tu práctica**, de forma tutelada
 
-* **Práctica 0**: Herramientas  
-Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre  
+Las sesiones de Laboratorio comienzan por la letra **L**. Esto es lo que haremos:
+
+* **Práctica 0**: Herramientas. Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre  
   * **L1**: Github y VSCode
   * **L2**: Wiki y markdown  
-* **Prácitca 1**: Tienda básica con Nodejs  
-Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
-* **L3**: Puesta en marcha
-* **L4**: Módulos
-
-### Práctica 2: Interacción cliente-servidor. Tienda mejorada
-* L5: Datos de la tienda y JSON
-* L6: Login, carrito, pedidos
-* L7: Búsquedas
-* L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
-
-### Práctica 3: Websockets: Chat
-* L9: Chat
-* L10: Chat
-
-### Practica 4: Electron: Home Chat
-
-* L11: Home chat
-* L12: Laboratorio puro. NO hay contenido nuevo 
-* L13: Laboratorio/Tutorias. No hay contenido nuevo
+* **Prácitca 1**: Tienda básica con Nodejs. Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
+  * **L3**: Puesta en marcha
+  * **L4**: Módulos
+* **Práctica 2*: Tienda mejorada. Añadiremos mejoras a nuestra tienda, para entender los mecanismos subyacentes
+  * **L5**: Datos de la tienda y JSON
+  * **L6**: Login, carrito, pedidos
+  * **L7**: Búsquedas
+  * **L8**: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
+* **Práctica 3**: Chat con WebSockets. Aprenderemos los mecanismos necesarios para comunicar aplicaciones web. Lo aplicaremos a la creación de un Chat de múltiples personas
+  * **L9**: Chat
+  * **L10**: Chat
+* **Práctica 4**: Electron. Convertiremos nuestro Chat, que funciona desde los navegadores, en una **Aplicación Nativa** que se puede ejecutar en cualquier sistema operativo (Linux, Mac, Windows)
+  * **L11**: Home chat
+  * **L12**: Laboratorio puro. NO hay contenido nuevo 
+  * **L13**: Laboratorio/Tutorias. No hay contenido nuevo
 
 ## Evaluación
 
+Las dos partes de la asignatura, Teoría y práctica se evalúan de manera independiente:
 
-## Actividades a realizar
+* **Teoría**: Se harán dos exámenes parciales, con preguntas cortas. Cada uno cuenta con una nota del 25%. El total de la teoría es el 50%
+* **Práctica**: Se evaluarán las prácticas al final del cuatrimestre. PERO la realización de las praćticas debe ser continua. Deberás dejar constancia de tus progresos en el repositorio abierto de github. Ahí estará el resultado de tu trabajo. Y se utilizará para tu evaluación: Los proyectos no surgen de la nada, de repente. Sino que son un proceso evolutivo, en el que se va aprendiendo y se van mejorando las cosas hasta llegar a un resultado final
+
+**Es MUY IMPORTANTE** que todas las semanas trabajes un poco (habrá tiempo en clase) y que dejes constancia de tu trabajo haciendo commits en el repositorio
+
+## Actividades a realizar en esta sesión
 
 * Envíame tu usuario de github (A través de la actividad de Aula Virtual)
 
