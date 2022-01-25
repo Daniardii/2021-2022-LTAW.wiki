@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/Portada/Portada.png)
 
 # Información
 
