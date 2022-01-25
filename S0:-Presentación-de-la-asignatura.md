@@ -14,7 +14,7 @@
 * [Organización de las clases](#organizaci%C3%B3n-de-las-clases)  
 * [Evaluación](#evaluaci%C3%B3n)  
 * [Actividades a realizar en esta sesión](#actividades-a-realizar-en-esta-sesi%C3%B3n)  
-* [Autor](#autor)  
+* [Autores](#autores)  
 * [Licencia](#licencia)  
 * [Enlaces](#enlaces)  
 
@@ -99,9 +99,10 @@ Las dos partes de la asignatura, Teoría y práctica se evalúan de manera indep
 
 - [ ] Envíame tu usuario de github (A través de la actividad de Aula Virtual)
 
-# Autor
+# Autores
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
