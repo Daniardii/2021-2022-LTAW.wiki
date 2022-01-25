@@ -14,10 +14,14 @@
 
 ## Introducción
 
+En el curso pasado, en la asignatura de [CSAAI](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki) nos centramos en aprender las tecnologías WEB del lado del ciente: HTML, CSS y JS. Hicimos diferentes aplicaciones web, como calculadoras, juevos, procesamiento de vídeo e imágen, etc...
+
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S00/intro-01.png)
 
-TODO
-* Lado del servidor
+En esta asignatura vamos a ver también **tecnologías WEB**, pero **DEL LADO DEL SERVIDOR**. Es lo que denominamos el **BACK-END**. El objetivo es entender cómo funcionan los servidores y los mecanismos disponibles para que diferentes clientes puedan intercambiar información entre sí
+
+
+
 
 * Herramientas a manejar y aprender:
   * VSCode
