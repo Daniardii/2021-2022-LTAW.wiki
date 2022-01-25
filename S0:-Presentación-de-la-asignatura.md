@@ -14,6 +14,8 @@
 
 ## Introducción
 
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S00/intro-01.png)
+
 TODO
 * Lado del servidor
 
