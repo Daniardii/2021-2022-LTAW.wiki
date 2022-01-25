@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Herramientas a manejar y aprender](#herramientas-a-manejar-y-aprender)  
 
 
 ## Introducción
