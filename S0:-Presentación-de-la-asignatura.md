@@ -58,11 +58,11 @@ En estas sesiones se presentarán los conceptos teóricos necesarios, pero de un
 
 En las sesiones de prácticas se proponen varios retos. Se proporcionan ejemplos básicos a partir de los cuales se deben extender para crear la aplicación web pedida. Estas sesiones comienzan por la letra **L**. Esto es lo que haremos:
 
-* **Práctica 0**: Herramientas
-Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre
-* **L1**: Github y VSCode
-* **L2**: Wiki y markdown
-* **Prácitca 1**: Tienda básica con Nodejs
+* **Práctica 0**: Herramientas  
+Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre  
+  * **L1**: Github y VSCode
+  * **L2**: Wiki y markdown  
+* **Prácitca 1**: Tienda básica con Nodejs  
 Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
 * **L3**: Puesta en marcha
 * **L4**: Módulos
