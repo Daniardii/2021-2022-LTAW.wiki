@@ -15,6 +15,7 @@
 * [Evaluación](#evaluaci%C3%B3n)  
 * [Actividades a realizar en esta sesión](#actividades-a-realizar-en-esta-sesi%C3%B3n)  
 * [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 ## Introducción
