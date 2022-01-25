@@ -13,7 +13,7 @@
 * [Herramientas a manejar y aprender](#herramientas-a-manejar-y-aprender)  
 * [Organización de las clases](#organizaci%C3%B3n-de-las-clases)  
 * [Evaluación](#evaluaci%C3%B3n)  
-* [Activades a realizar en esta sesión](#actividades-a-realizar-en-esta-sesi%C3%B3n)  
+* [Actividades a realizar en esta sesión](#actividades-a-realizar-en-esta-sesi%C3%B3n)  
 
 
 ## Introducción
@@ -94,7 +94,7 @@ Las dos partes de la asignatura, Teoría y práctica se evalúan de manera indep
 
 ## Actividades a realizar en esta sesión
 
-* Envíame tu usuario de github (A través de la actividad de Aula Virtual)
+- [ ] Envíame tu usuario de github (A través de la actividad de Aula Virtual)
 
 # Autor
 
