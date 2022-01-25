@@ -14,6 +14,17 @@
 
 ## Introducción
 
+TODO
+* Lado del servidor
+
+* Herramientas a manejar y aprender:
+  * VSCode
+  * Github con VSCode
+  * Creación de wikis
+  * Programación en Nodejs
+  * Paquetes de Nodejs
+  * Electron
+  * Aframe
 
 ## Organización de las clases
 
