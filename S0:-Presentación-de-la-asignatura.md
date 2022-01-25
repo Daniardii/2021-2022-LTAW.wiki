@@ -18,28 +18,70 @@ En el curso pasado, en la asignatura de [CSAAI](https://github.com/myTeachingURJ
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S00/intro-01.png)
 
-En esta asignatura vamos a ver también **tecnologías WEB**, pero **DEL LADO DEL SERVIDOR**. Es lo que denominamos el **BACK-END**. El objetivo es entender cómo funcionan los servidores y los mecanismos disponibles para que diferentes clientes puedan intercambiar información entre sí
+En esta asignatura vamos a ver también **tecnologías WEB**, pero **DEL LADO DEL SERVIDOR**. Es lo que denominamos el **BACK-END**. El objetivo es entender cómo funcionan los servidores y los mecanismos disponibles para que diferentes clientes puedan intercambiar información entre sí. Nos vamos a centrar fundamentalmente en [Nodejs](https://nodejs.org/en/)
 
+## Herramientas a manejar y aprender
 
+Esta asignatura es **eminentemente práctica**, y uno de sus objetivos es **dominar** diferentes herrameintas muy utilizadas en el ambiente laboral:
 
+* VSCode
+* Github con VSCode
+* Creación de wikis
+* Programación en Nodejs
+* Paquetes de Nodejs
+* Electron
+* Aframe
 
-* Herramientas a manejar y aprender:
-  * VSCode
-  * Github con VSCode
-  * Creación de wikis
-  * Programación en Nodejs
-  * Paquetes de Nodejs
-  * Electron
-  * Aframe
+La única manera de dominar una herramienta es **practicando mucho**
 
 ## Organización de las clases
 
-Las clases se organizarán en **sesiones de teoría** y **sesiones de práctica**
+Las clases se organizarán en **sesiones de teoría** y **sesiones de práctica**, aunque ambas las daremos en el Laboratorio, utilizando el ordenador
 
 ### Sesiones de Teoría
 
+En estas sesiones se presentarán los conceptos teóricos necesarios, pero de una forma práctica (con el ordenador delante). Para lograr su asimilación es necesario hacer ejemplos y pensar sobre ellos. Las sesiones de teoría se denotan por la letra **S**. Veremos lo siguiente:
+
+* **S1**: Lenguajes de marcado. Markdown
+* **S2**: Node.js
+* **S3**: Node.js. Módulos
+* **S4**: XML
+* **S5**: JSON
+* **S6**: Formularios y Cookies
+* **S7**: Peticiones AJAX  
+* **S8**: NPM. Paquetes node.js
+* **S9**: Websockets
+* **S10**: Electron
+* **S11**: A-frame 
+ 
 ### Sesiones de Práctica
 
+En las sesiones de prácticas se proponen varios retos. Se proporcionan ejemplos básicos a partir de los cuales se deben extender para crear la aplicación web pedida. Estas sesiones comienzan por la letra **L**. Esto es lo que haremos:
+
+* **Práctica 0**: Herramientas
+Aprenderemos el manejo de Github, VSCode y las wikis. Estas herramietnas las utilizaremos durante TODO el cuatrimestre
+* **L1**: Github y VSCode
+* **L2**: Wiki y markdown
+* **Prácitca 1**: Tienda básica con Nodejs
+Haremos nuestro primer servidor web básico, utilizando Nodejs. La temática será **Una tienda**
+* **L3**: Puesta en marcha
+* **L4**: Módulos
+
+### Práctica 2: Interacción cliente-servidor. Tienda mejorada
+* L5: Datos de la tienda y JSON
+* L6: Login, carrito, pedidos
+* L7: Búsquedas
+* L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica
+
+### Práctica 3: Websockets: Chat
+* L9: Chat
+* L10: Chat
+
+### Practica 4: Electron: Home Chat
+
+* L11: Home chat
+* L12: Laboratorio puro. NO hay contenido nuevo 
+* L13: Laboratorio/Tutorias. No hay contenido nuevo
 
 ## Evaluación
 
