@@ -194,9 +194,7 @@ Ahora nos pregunta si con fiamos de los autores de ese proyecto. Le decimos que 
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
 
-¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas. En la parte de la derecha sigue la ventana de bienvenida (Welcome). La cerramos. Así es como debería quedar ahora **tu ventana de VSCode**:
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-14-github-project-ready.png)
+¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas
 
 ### Haciendo una modificación
 
