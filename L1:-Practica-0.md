@@ -158,7 +158,7 @@ Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador
 
 Pinchamos en el botón verde que pone **CODE**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-06-github-clone-2.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/VScode-05-github-clone-2.png)
 
 La **URL** de nuestro repo se queda **copiada**.
 
