@@ -188,7 +188,11 @@ Pulsa en la opción que dice "**Select Repository Location**"
 
 Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/VScode-12-github-clone-7-bis.png)
+
+Ahora nos pregunta si con fiamos de los autores de ese proyecto. Le decimos que sí, pinchando en **YES, I Trust the Authors**
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
 
 ¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas. En la parte de la derecha sigue la ventana de bienvenida (Welcome). La cerramos. Así es como debería quedar ahora **tu ventana de VSCode**:
 
