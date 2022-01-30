@@ -19,6 +19,15 @@
 * [Christian Abad González](https://github.com/ChristianAbadGonzalez)  
 * [Cristina Delgado Huertas](https://github.com/cdelgadoh)  
 * [Javier Gabari Uriz](https://github.com/jgabari)  
+* [Raquel Galán Montes](https://github.com/jgabari)  
+* [Borja Carretero Oliva](https://github.com/Borjatis)  
+* [Noelia Arroyo Castaño](https://github.com/narroyoc96)  
+* [Oscar Esteban Olmo](https://github.com/oscar-esteban)  
+* [Estefanía Portillo Castro](https://github.com/EstefaniaP)  
+* [Ana Villaneva Ortiz](https://github.com/anavillanuevaurjc)  
+* [Alberto Iglesias Delgado](https://github.com/aiglesiasd)  
+* [Anaïs Torres Martínez](https://github.com/Sianats)  
+
 
 
 # Cursos anteriores
