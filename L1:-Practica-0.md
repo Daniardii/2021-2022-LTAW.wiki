@@ -1,9 +1,9 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/Portada/Portada.png)
 
 # Sesión Laboratorio 1: Práctica 0-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 9 de Febrero de 2021
+* **Fecha**: Lunes, 31 de Enero de 2022
 * **Objetivos de la sesión**: 
   * Puesta en marcha del repositorio de Github
   * Instalación de VSCode
