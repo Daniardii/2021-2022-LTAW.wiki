@@ -136,15 +136,11 @@ Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubunt
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
 
-* **Arranca VScode**. Te aparecerá una pantalla similar a esta:
+* **Arranca VScode**. Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-03-start.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/VSCode-04.png)
 
-Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
-
-La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
+La versión que se nos ha instalado es la **1.63**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
 ## VSCode y Github
 
