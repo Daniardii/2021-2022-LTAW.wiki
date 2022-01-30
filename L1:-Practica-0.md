@@ -67,11 +67,11 @@ Como nombre del repositorio pon este **LTAW-Practicas** (¡¡ESPECIFICACIÓN!!).
 
 En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
 
-* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2020-2021-LTAW-Practicas**
+* Entra en **tu página principal de github** y localiza el repositorio recién creado: **LTAW-Practicas**
 
 Este es el que se me acaba de crear a mí, como usuario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/github-04.png)
 
 Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
 
