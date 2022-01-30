@@ -61,7 +61,7 @@ Esta es una imagen de mi página de usuario de github:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/github-02.png)
 
-Como nombre del repositorio usa el **mismo** de la plantilla: **2020-2021-LTAW-Practicas** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
+Como nombre del repositorio pon este **LTAW-Practicas** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/github-03.png)
 
