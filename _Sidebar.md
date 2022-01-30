@@ -21,7 +21,7 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 0: Herramientas
 
-* L1: Github y VSCode
+* [L1: Github y VSCode](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L1:-Practica-0)  
 * L2: Wiki y markdown
 
 ### Práctica 1: Node.js: Tienda Básica
