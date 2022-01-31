@@ -363,25 +363,21 @@ El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **
 
 Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
 
-Añadimos otro cambio al fichero README.md 
+Añadimos otro cambio al fichero README.md y lo guardamos
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-03.png)
-
-Lo guardamos
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-29.png)
 
 Entramos en el **Source Control** y localizamos la opción de **rechazar** el cambio: Es una flecha hacia atrás que está a la derecha del README.md:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-06.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-30.png)
 
 Hacemos click. Nos aparece un mensaje de confirmación
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-07.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-31.png)
 
 Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-08.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-32.png)
 
 
 ### Añadiendo ficheros al proyecto
