@@ -490,7 +490,7 @@ Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro f
 
 Para manejar **VSCode** y **Github** con solturas necesitas "horas de vuelo". La única forma de interiorizar el **flujo de trabajo** y aprender a usar las herramientas es **practicando**. No hay otro secreto. Cuanto más practiques mejor. Además de los ejercicios de esta asignatura, te recomiendo que te crees **tus propios repositorios** para practicar. Haz tus propios proyectos y súbelos a github. Practica con ellos usando VSCode
 
-Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **2020-2021-LTAW-PRACTICAS**
+Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **LTAW-PRACTICAS**
 
 ### Ejercicio 1
 
@@ -532,7 +532,7 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 - [ ] Instalar **VSCode**
 - [ ] Crearte **cuenta** en Github
 - [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
-- [ ] Crearte el repositorio **2020-2021-LTAW-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas) )
+- [ ] Crearte el repositorio **LTAW-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/LTAW-plantillas) )
 - [ ] Hacer las actividades guiadas de la sesión, para aprender
 - [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
 
