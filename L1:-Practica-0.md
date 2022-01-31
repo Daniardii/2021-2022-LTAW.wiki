@@ -530,9 +530,9 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
 - [ ] Instalar **Git**
 - [ ] Instalar **VSCode**
-- [ ] Crearte **cuenta** en Github
-- [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
-- [ ] Crearte el repositorio **LTAW-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/LTAW-plantillas) )
+- [ ] Créate la **cuenta** en Github (si no la tuvieses)
+- [ ] Envía por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
+- [ ] Créate el repositorio **LTAW-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/LTAW-plantillas) )
 - [ ] Hacer las actividades guiadas de la sesión, para aprender
 - [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
 
