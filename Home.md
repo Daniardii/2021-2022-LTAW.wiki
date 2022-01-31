@@ -29,6 +29,7 @@
 * [Anaïs Torres Martínez](https://github.com/Sianats)  
 * [Iván Perez Lorenzo](https://github.com/iperezl2017)  
 * [Sara Fernández](https://github.com/saraft31)  
+* [Javier Gonzalo Álvarez](https://github.com/jgozalox)  
 
 
 # Cursos anteriores
