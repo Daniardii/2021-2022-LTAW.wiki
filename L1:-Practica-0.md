@@ -230,25 +230,25 @@ Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en
 
 * En una **primera fase** seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-5.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-05.png)
 
 Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde podemos ver todos los **ficheros que hemos aceptamos** para formar parte de la siguiente versión. En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-6.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-06.png)
 
 * En la **segunda fase** lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
 
 Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-7.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-07.png)
 
 Y ahora pulsamos el botón superior de check (commit). Así es como se nos quedará la ventana: 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-8.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-08.png)
 
 Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repostiorio. Es decir, que está todo actualizado. Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. Ahora no hay ningún fichero de color Naranaja
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-9.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-09.png)
 
 Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo que antes no estaba. Nos está indicando que **en nuestro repositorio local hay un cambio** (un commit) nuevo con respecto a lo que hay en el **repositorio remoto**. Es decir, que **NO están sincronizamos**
 
