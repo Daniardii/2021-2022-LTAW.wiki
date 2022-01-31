@@ -382,7 +382,7 @@ Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche 
 
 ### Añadiendo ficheros al proyecto
 
-El **proyecto** que estamos haciendo se llama **2020-2021-LTAW-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+El **proyecto** que estamos haciendo se llama **LTAW-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
 
 Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
 
@@ -390,29 +390,29 @@ Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde 
 
 **Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-33.png)
 
 Al pinchar en **Open Containing Folder** se nos abre el navegador de archivos de nuestro sistema en el directorio que contiene a esa carpeta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-34.png)
 
 Ahora podemos navegar entre las carpetas con normalidad. Nos metemos dentro de **P0**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-35.png)
 
 y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-04.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-36.gif)
 
 Nos vamos al VSCode y ahí podemos ver el **nuevo fichero**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-05.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-37.png)
 
 Aparece en **color verde**. Significa que es un **fichero nuevo**, que está en la carpeta del proyecto pero que **NO está guardado en el repositorio**. En su parte derecha vemos que tiene la **letra U** (Untracked). Significa que no se le está haciendo un seguimiento a este fichero, porque no es está en repositorio. Es decir, que no hay control de versiones
 
 Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el fichero se **visualiza la imagen** en la parte de la derecha:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-06.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-38.png)
 
 #### Añadiendo el fichero al repositorio (commit)
 
