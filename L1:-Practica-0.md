@@ -286,11 +286,11 @@ Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: RE
 
 Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-1.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-14.gif)
 
 Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-2.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-15.png)
 
 ### Sincronizando los repositorios la primera vez
 
