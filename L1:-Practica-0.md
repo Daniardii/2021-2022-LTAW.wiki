@@ -258,19 +258,19 @@ Podemos trabajar en local todo lo que queramos, añadiendo los commits necesario
 
 Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-1.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-10.png)
 
 Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-2.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-11.png)
 
 Y si hacemos click en el commit en cuestión, en la parte derecha del VSCode se muestran los cambios: En la izquierda se encuentra el **fichero ANTES** de haber realizado el **Commit**, y en la derecha el **cambio introducido** por ese commit:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-3.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-12.png)
 
 Si pulsamos por ejemplo en el **commit inicial**, vemos los cambios introducidos:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-4.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-13.png)
 
 No había ninguna línea (por eso está en rojo la línea 1: no existía) y se han introducido dos líneas de texto, la 1 y la 2
 
