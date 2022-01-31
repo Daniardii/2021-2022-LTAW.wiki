@@ -418,23 +418,23 @@ Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el ficher
 
 Para incluir este fichero en el respositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-07.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-39.png)
 
 Al hacerlo pasa a la parte superior, para indicar que se va a añadir en el próximo commit. En su derecha aparece una **A**. Esto nos indica que es un fichero que se va a **AÑADIR al repositorio**: antes no estaba
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-20-adding-08.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-40.png)
 
 Ahora hacemos el **commit** como ya sabemos: Escribimos un comentario y pulsamos en commit (O le damos al Ctrl-Enter)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-09.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-41.png)
 
 Y **sincronizamos** con el repositorio remoto. Una vez terminado, así es como nos queda VSCode:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-10.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-42.png)
 
 Desde el navegador vemos que el fichero ya está subido al **repositorio remoto**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-11.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-43.png)
 
 #### Añadiendo un fichero de texto desde VSCode
 
