@@ -30,7 +30,15 @@
 * [Iván Perez Lorenzo](https://github.com/iperezl2017)  
 * [Sara Fernández](https://github.com/saraft31)  
 * [Javier Gonzalo Álvarez](https://github.com/jgozalox)  
-
+* [Kevin Alcides Benitez Tenesaca](https://github.com/kbenitez29)
+* [Hanae Igalla El Youssfi](https://github.com/hanaiga)  
+* [Gerardo Romero Mendoza](https://github.com/Gerardo-Romero)  
+* [Alberto García Zafra](https://github.com/perto97)  
+* [Adrián Barahona Cáceres](https://github.com/adri7bara)
+* [Jose Antonio Bejarano Sigüenza](https://github.com/jabejarano)  
+* [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
+* [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)
+* [Lourdes Lozano](https://github.com/LourdesLozano)  
 
 # Cursos anteriores
 
