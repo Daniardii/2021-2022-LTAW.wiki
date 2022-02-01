@@ -117,7 +117,7 @@ En el Nivel 5 sólo está el elemento terminal "Texto 1"
 
 * **b)** Dibuja su **estructura en árbol**
 
-TODO
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/Soluciones/S01/Ej4-02.png)
 
 ### Ejercicio 5
 
