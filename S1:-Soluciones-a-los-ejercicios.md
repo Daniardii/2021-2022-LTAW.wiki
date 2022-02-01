@@ -62,7 +62,7 @@
 
 Los elementos contenedores son aquellos que tiene en su interior otros elementos. En total hay **11 Elementos contenedores**. Si los contamos por niveles, tenemos lo siguiente: En el nivel 0 está *Universidad*. En el nivel 1: *Escuela*. En el nivel 2: *Nombre*, *Grado*, y *Grado*. En el nivel 3: *Nombre*, *Asignatura*, *Asignatura*, *Asignatura*, *Nombre*, *Asignatura*
 
-* **c)** ¿Cuantos elementos NO terminales hay?**
+* **c)** ¿Cuantos elementos terminales hay?**
 
 Los elementos terminales son los que no contienen otros elementos, y están situados justo al final de cada rama. En total hay 7. Si los contamos por niveles tenemos: En el nivel 3: "ETSI Telecomunicación". En el nivel 4: "Ingeniería en Sistemas Audiovisuales y Multimedia", "LTAW", "CSAAI", "ASA II", "Ingeniería en Robótica Software", "AC"
 
