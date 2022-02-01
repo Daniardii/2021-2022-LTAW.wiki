@@ -58,6 +58,10 @@
 </Universidad>
 ```
 
+* **b)** ¿Cuántos elementos contenedores hay? Indica sus nombres
+
+Los elementos contenedores son aquellos que tiene en su interior otros elementos. En total hay 11 Elementos contendores. Si los contamos por niveles, tenemos lo siguiente: En el nivel 0 está *Universidad*. En el nivel 1: *Escuela*. En el nivel 2: *Nombre*, *Grado*, y *Grado*. En el nivel 3: *Nombre*, *Asignatura*, *Asignatura*, *Asignatura*, *Nombre*, *Asignatura*
+
 ## Ejercicio 3
 
 TODO
