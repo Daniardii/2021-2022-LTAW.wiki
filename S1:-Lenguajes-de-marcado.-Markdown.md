@@ -553,6 +553,10 @@ Este arbol representa la **estructura** del tipo de documento **generic**, que e
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/Ejercicio-03-1.png)
 
 * **a)** Escribe el documento en SGML que representa esa estructura
+* **b)** ¿Cuantos elementos hay en total?
+* **c)** ¿Cuantos elementos terminales hay?. Indica sus valores
+* **d)** ¿Cuantos elementos no terminales hay?. Indica cuántos hay en cada nivel
+* **e)** ¿Cuantos elementos hay en el nivel 5?
 
 ### Ejercicio 4
 
