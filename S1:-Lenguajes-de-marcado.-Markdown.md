@@ -537,7 +537,7 @@ Dado este documento descrito en **SGML**, usando el tipo de documento **urjc_ml*
 
 ### Ejercicio 2
 
-Este arbol representa la **estructura** del tipo de documento **universidad**, que está definido en el archivo llamado **universidad.dtd**. Los **nombres de las etiquetas** de cada elemento del árbol están escritos en los nodos. Estos **nombres con válidos** y se encuentra definidos dentro del **documento DTD**
+Este arbol representa la **estructura** del tipo de documento **universidad**, que está definido en el archivo llamado **universidad.dtd**. Los **nombres de las etiquetas** de cada elemento del árbol están escritos en los nodos. Estos **nombres son válidos** y se encuentra definidos dentro del **documento DTD**
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/Ejercicio-02-1.png)
 
