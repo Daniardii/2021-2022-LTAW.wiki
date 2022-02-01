@@ -463,7 +463,7 @@ Al **renderizarlo** queda así:
 
 En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
 
-![](https://github.com/myTeachingURJC/2021-2022/raw/main/S01/vscode-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/vscode-01.png)
 
 En la superior derecha vemos un icono (Open preview to the side) para abrir una **previsualización** del fichero markdown que está abierto. Lo pulsamos y vemos el **renderizado del REAME.md**. Si hemos hemos los ejercicios de la **práctica 0-1**, saldrá algo parecido a esto:
 
