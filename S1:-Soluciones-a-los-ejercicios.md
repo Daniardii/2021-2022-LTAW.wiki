@@ -36,7 +36,27 @@
 
 ## Ejercicio 2
 
-TODO
+* **a)** Documento SGML que representa la estructura dada:
+
+```sgml
+<!DOCTYPE Universidad SYSTEM "Universidad.dtd">
+
+<Universidad>
+  <Escuela>
+    <Nombre>ETSI Telecomunicacion</Nombre>
+    <Grado>
+      <Nombre>Ingeniería en Sistemas Audiovisuales y Multimedia</Nombre>
+      <Asignatura>LTAW</Asignatura>
+      <Asignatura>CSAAI</Asignatura>
+      <Asignatura>ASA II</Asignatura>
+    </Grado>
+      <Nombre>Ingeniería en Robótica Software</Nombre>
+      <Asignatura>AC</Asignatura>
+    <Grado>
+    </Grardo>
+  </Escuela>
+</Universidad>
+```
 
 ## Ejercicio 3
 
