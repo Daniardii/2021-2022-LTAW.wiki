@@ -121,7 +121,7 @@ En el Nivel 5 sólo está el elemento terminal "Texto 1"
 
 ### Ejercicio 5
 
-TODO
+Está resuelto en la propia Sesión 1, como ejemplo de uso del Markdown
 
 # Autores
 
