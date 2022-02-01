@@ -165,6 +165,8 @@ Esto es precisamente lo que permite el **lenguaje SGML**: Nos permite crear **nu
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/sgml-03.png)
 
+Las siglas de **SGML** significan **S**tandard **G**eneralized **M**arkup **L**anguage:  Lenguaje de marcado General Normalizado
+
 Siguiendo con el ejemplo anterior, voy a definir **mi propio lenguaje de marcado**, al que voy a bautizar con el nombre **OBML**: **OBijuan's Markup Languges** (Lenguaje de marcado de Obijuan)
 
 Usando **SGML** escribimos la definición de nuestro lenguaje en el **fichero obml.dtd**. No vamos a entrar en detalles sobre SGML ni en cómo se definen lenguajes. Simplemente tenemos que saber que la **definición de las etiquetas del lenguaje OBML** está en ese fichero
