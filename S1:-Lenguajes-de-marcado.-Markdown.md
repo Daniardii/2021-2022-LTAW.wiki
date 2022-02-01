@@ -556,7 +556,7 @@ Este arbol representa la **estructura** del tipo de documento **generic**, que e
 * **b)** ¿Cuantos elementos hay en total?
 * **c)** ¿Cuantos elementos terminales hay?. Indica sus valores
 * **d)** ¿Cuantos elementos no terminales hay?. Indica cuántos hay en cada nivel
-* **e)** ¿Cuantos elementos hay en el nivel 5?
+* **e)** ¿Cuantos elementos hay en el nivel 5?.Indica sus nombres
 
 ### Ejercicio 4
 
