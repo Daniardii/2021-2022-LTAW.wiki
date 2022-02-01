@@ -70,7 +70,44 @@ Los elementos terminales son los que no contienen otros elementos, y están situ
 
 ## Ejercicio 3
 
-TODO
+**a)** Escribe el documento en SGML que representa esa estructura
+
+```sgml
+<!DOCTYPE Generic SYSTEM "generic.dtd">
+
+<Generic>
+  <Contenedor>
+    Texto 5
+    <Contendor>
+      <Contenedor>
+        <Contenedor>
+          Texto 1
+        </Contenedor>
+        Texto 2
+      </Contenedor>
+      Texto 3
+      <Contenedor>
+        Texto 4
+      </Contenedor>
+    </Contenedor>
+  </Contenedor>
+</Generic>
+```
+* **b)** Cuantos elementos hay en total?
+
+En total hay 11 elementos
+
+* **c)** ¿Cuantos elementos terminales hay?. Indica sus valores
+
+  Hay 5 elementos terminales. Nivel 2: "Texto 5". Nivel 3: "Texto 3". Nivel 4: "Texto 2" y "Texto 4". Nivel 5: "Texto 1"
+
+* **d)** ¿Cuantos elementos no terminales hay?. Indica cuántos hay en cada nivel
+
+Hay 6 elementos no terminales. Nivel 0: hay 1 (Generic). Nivel 1: 1 (Contendor). Nivel 2: 1 (Contenedor). Nivel 3: 2. Nivel 4: 1
+
+* **e)** ¿Cuantos elementos hay en el nivel 5?.Indica sus nombres
+
+En el Nivel 5 sólo está el elemento terminal "Texto 1"
 
 ## Ejercicio 4
 
