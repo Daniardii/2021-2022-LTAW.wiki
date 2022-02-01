@@ -49,7 +49,7 @@ Para **describir** o **explicar** un proyecto en ingeniería utilizamos un **len
 
 Imaginemos que estamos escribiendo un **documento técnico** para describir nuestro último proyecto hecho con *node.js*. Antes de entrar en materia escribimos una breve introducción sobre node.js:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S01/lenguaje-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/lenguaje-01.png)
 
 **Observamos** varias cosas:
 
