@@ -15,7 +15,7 @@
 * S10: Electron
 * S11: A-frame 
 
-## Soluciones
+### Soluciones
 * [Ejercicios S1](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S1:-Soluciones-a-los-ejercicios)  
 
 # LABORATORIO
