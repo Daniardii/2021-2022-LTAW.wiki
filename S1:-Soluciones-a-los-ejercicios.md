@@ -30,7 +30,9 @@
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/Soluciones/S01/Ej1-01.png)
 
-* **g)** TODO
+* **g)** Estructura en árbol del documento:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/Soluciones/S01/Ej1-02.png)
 
 ## Ejercicio 2
 
