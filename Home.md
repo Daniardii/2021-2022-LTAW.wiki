@@ -39,6 +39,7 @@
 * [Paula Sepúlveda Membrilla](https://github.com/paulasm13)  
 * [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)
 * [Lourdes Lozano](https://github.com/LourdesLozano)  
+* [Jorge Barrado Vicente](https://github.com/jorgebarrado)  
 
 # Cursos anteriores
 
