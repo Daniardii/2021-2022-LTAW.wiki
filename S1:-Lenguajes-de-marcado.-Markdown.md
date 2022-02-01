@@ -195,9 +195,9 @@ En el fichero **nodejs.obml** escribimos lo siguiente:
 </obml>
 ```
 
-La etiqueta que antes usábamos como **<documento>** se ha redefinido a **<obml>** para indicar que es un **documento de tipo obml**. Todo lo demás es igual que en el ejmplo del apartado anterior
+La etiqueta que antes usábamos como **\<documento\>** se ha redefinido a **\<obml\>** para indicar que es un **documento de tipo obml**. Todo lo demás es igual que en el ejmplo del apartado anterior
 
-En **SGML** también se define la **etiqueta <!-- -->** para incluir **comentarios**
+En **SGML** también se define la **etiqueta \<!-- --\>** para incluir **comentarios**
 
 Usando obml podemos escribir un **segundo documento**, que llamamos **test.obml**. La primera línea es la misma que en el documento nodejs.obml, para indicar que es también del tipo obml. Pero el contenido es diferente
 
