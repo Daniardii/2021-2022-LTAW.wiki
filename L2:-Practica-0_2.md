@@ -106,7 +106,7 @@ Pinchamos en la pestaña **Wiki** del repositorio de prácticas. Nos aparecerá 
 
 Por defecto la wiki está desactivada, y sin ninguna página. Para **activarla** pinchamos el botón verde **Create the First page**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-02.png)
 
 Ya podemos introducir los datos de la nueva página. El título que tiene por defecto es **Home**. Lo podemos cambiar al que más nos guste (página principal, documentación, etc...)
 
