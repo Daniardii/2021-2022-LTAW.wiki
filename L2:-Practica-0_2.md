@@ -148,7 +148,7 @@ En la **barra de formato** tenemos más opciones: encabezados (h1, h2, h3), itá
 
 Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es el aspecto actual de nuestra wiki:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-09.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-09.png)
 
 ## Historial de la wiki
 
