@@ -57,7 +57,7 @@ En esta **práctica 0-2** crearemos el **esqueleto de nuestra wiki** donde docum
 
 ## Enunciado Práctica 0 (ESPECIFICACIONES)
 
-Crear la **wiki** asociada a tu repositorio **LTAW-Practicas**. La **página principal** de esta wiki deberá contener la siguiente información, divida en **apartados independientes**:
+Crea la **wiki** asociada a tu repositorio **LTAW-Practicas**. La **página principal** de esta wiki deberá contener la siguiente información, divida en **apartados independientes**:
 
 * **Portada** o cabecera general (para saber en qué lugar de la wiki estamos)
 * **Índice de contenido**: Enlaces a las diferentes secciones de la página principal
@@ -82,7 +82,7 @@ Las **imágenes** usadas en la documentación de cada prácticas se situarán en
 
 ## Elementos de un repositorio
 
-Si nos vamos a nuestro repositorio **2020-2021-LTAW-Practicas**, vemos las **carpetas** y **ficheros** disponibles. Pero en un repositorio de github hay **más elementos** que nos ayudan en nuestro **proyecto**. Los demos en la parte superior. Por defecto está activada la pestaña **Code** que nos da acceso a los ficheros
+Si nos vamos a nuestro repositorio **LTAW-Practicas**, vemos las **carpetas** y **ficheros** disponibles. Pero en un repositorio de github hay **más elementos** que nos ayudan en nuestro **proyecto**. Los demos en la parte superior. Por defecto está activada la pestaña **Code** que nos da acceso a los ficheros
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/github-01.png)
 
