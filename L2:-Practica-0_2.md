@@ -114,11 +114,11 @@ Por defecto la página está configurada para admitir **markdown**, que es el qu
 
 En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-03.png)
 
 Nos aparece el aspecto actual de la página. En la parte superior del navegador tenemos la **URL completa** de nuestra **página principal de la wiki**. Esta es la dirección que utilizaremos para dar **acceso directo** a otras personas a nuestra **documentación**
 
-La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki)
+La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/LTAW-Practicas/wiki](https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki)
 
 En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto nos indica que actualmente la wiki contiene sólo 1 página. Es la que acabamos de crear
 
@@ -126,25 +126,25 @@ En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto no
 
 Para **modificar** una página de la wiki pinchamos en el botón superior derecho que pone **Edit**. Vamos a editar nuestra página principal:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-04.png)
 
 Al apretar el botón de **EDIT** entramos en el **modo edición** y podemos añadir más textos. Por defecto estamos en la pestaña que pone **Write**: modo de escritura
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-05.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-05.png)
 
 En cualquier momento podemos pinchar en la **pestaña Preview** para ver una **previsualización** del texto markdown actual. Como de momento sólo hemos introducido texto normal, no notaremos mucha diferencia (salvo que en el modo de previsualización NO nos permite escribir)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-06.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-06.png)
 
 Volvemos a la pestaña **Write** para continuar escribiendo. Vamos a escribir un texto en **Negrita**. Ya hemos visto en la clase de teoría que para resaltar un texto en negrita utilizamos los **dos asterioscos** colocados delante y detrás de la frase a convertir en negrita: `**Texto en negrita**`
 
 Github nos ofrece la posiblidad de hacerlo a través de la **interfaz web**, seleccionando el texto y pinchando en el botón **B**. Nos añade automáticamente los dos asteriscos. En esta **animación** se muestra el proceso: Se añade el texto en negrita, se previualiza y se vuelve al **modo write**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-07.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-07.gif)
 
 En la **barra de formato** tenemos más opciones: encabezados (h1, h2, h3), itálica, enlace, imágenes...
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-08.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-08.png)
 
 Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es el aspecto actual de nuestra wiki:
 
