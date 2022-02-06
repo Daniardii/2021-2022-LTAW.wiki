@@ -37,7 +37,7 @@
 
 Cualquier proyecto realizado en ingeniería tiene una parte muy importante: la **documentación**. La mayoría de las veces, la realizacion de una **buena documentación** requiere más tiempo que el propio proyecto
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/doc-01.jpg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/doc-01.jpg)
 
 En un **primer nivel** diferenciamos **dos tipos** de documentación:
 
@@ -84,7 +84,7 @@ Las **imágenes** usadas en la documentación de cada prácticas se situarán en
 
 Si nos vamos a nuestro repositorio **LTAW-Practicas**, vemos las **carpetas** y **ficheros** disponibles. Pero en un repositorio de github hay **más elementos** que nos ayudan en nuestro **proyecto**. Los demos en la parte superior. Por defecto está activada la pestaña **Code** que nos da acceso a los ficheros
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/github-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/github-01.png)
 
 Pero existen más elementos:
 
