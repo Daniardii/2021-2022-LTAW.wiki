@@ -51,7 +51,7 @@ En un **segundo nivel** está la documentación que amplía lo anterior con la i
 
 Cada **práctica de LTAW** es un **mini-proyecto**. Para poder realizarlo primero tendremos que aprender cosas, practicarlas, asimilarlas y después implementar el proyecto pedido. Y por supuesto, como todo proyecto, tendremos que **documentarlo**
 
-La **documentación** la realizaremos en la **wiki de github** asociada a nuestro repositorio de prácticas (2020-2021-LTAW-Practicas), y la escribiremos usando **Markdown**
+La **documentación** la realizaremos en la **wiki de github** asociada a nuestro repositorio de prácticas (LTAW-Practicas), y la escribiremos usando **Markdown**
 
 En esta **práctica 0-2** crearemos el **esqueleto de nuestra wiki** donde documentaremos cada una de las prácticas del curso. Sólo mirando esta wiki, cualquier ingeniero deberá entender vuestras prácticas, y ponerlas en marcha
 
@@ -102,7 +102,7 @@ En las prácticas de LTAW sólo utilizaremos la pestaña de **Código** (Code) y
 
 Pinchamos en la pestaña **Wiki** del repositorio de prácticas. Nos aparecerá una pantalla como la siguiente:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-01.png)
 
 Por defecto la wiki está desactivada, y sin ninguna página. Para **activarla** pinchamos el botón verde **Create the First page**:
 
@@ -154,19 +154,19 @@ Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es 
 
 Debajo del título (*Home* en mi caso) nos aparece el **número de ediciones** que hemos realizado hasta el momento: 2. Si pinchamos en ese enlace vemos el **historial de la wiki**: todos los cambios que se han realizado hasta llegar a la versión actual
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-10-rev-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-10-rev-01.png)
 
 En la **izquierda** están los comentarios de los cambios (por defecto, nos añade un nombre si nosotros no hemos escrito ningún comentario). En la derecha aparece un **código** que enlaza a la wiki que había en esa versión. Vamos a pinchar para ver **cómo estaba**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-10-rev-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-10-rev-02.png)
 
 En la **URL** que aparece en el navegador podemos ver si estamos accediendo a la última versión o bien a alguna anterior. Por ejemplo, la URL de la primera versión es:
 
-[https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633)
+[https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633)
 
 Mientras que la **última versión** de la **página principal** estará siempre en esta URL:
 
-[https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki)
+[https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki](https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki)
  
 ## Colocando una imagen de prueba
 
@@ -175,35 +175,35 @@ Las imágenes en la wiki se añaden en **dos pasos**:
 * **Paso 1**: Subir la imagen a tu repositorio
 * **Paso 2**: Enlazar la imagen usando markdown desde la wiki
 
-Como ejemplo de colocar una imagen en la wiki utilizaremos la que ya hemos previamente subido en el [Ejercicio 2 de la Sesión L1](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L1:-Practica-0#ejercicio-2) de laboratorio: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+Como ejemplo de colocar una imagen en la wiki utilizaremos la que ya hemos previamente subido en el [Ejercicio 2 de la Sesión L1](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L1:-Practica-0#ejercicio-2) de laboratorio: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/Ejercicio2-img1.gif)
 
 El **paso 1** ya está, por tanto, completado: la imagen se encuentra ya en nuestro repositorio. Nos vamos al repositorio en la web y localizamos el fichero: copiamos su URL
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-11-img-01.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-01.gif)
 
 Ahora **editamos la wiki** y ponemos el enlace a la imagen utilizando la notación markdown (también podemos usar la barra de formato)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-11-img-02.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-02.gif)
 
 Y así es como queda la wiki de momento
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-11-img-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-03.png)
 
 ## Creando la plantilla de la barra lateral
 
 Nuestra wiki, según las indicaciones de las ESPECIFICACIONES de la práctica 0, deberá tener un **panel lateral índice**. Para crear el panel lateral pinchamos en la opción **Add a custom sidebar** situado en la parte derecha de la wiki:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-12-sidebar-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-12-sidebar-01.png)
 
 La **barra lateral** es otra página de la wiki, que se edita **exactamente igual** que el resto de páginas. En la barra lateral deberemos colocar **enlaces** a las **páginas de la documentación** de las diferentes prácticas. Como de momento no las tenemos hechas, simplemente pondremos la **plantilla** con los nombres, sin añadir los enlaces todavía:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-12-sidebar-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-12-sidebar-02.png)
 
 En la parte superior pondremos un enlace a la página principal (Se deja indicado, pero lo debes hacer tú, es parte de la práctica)
 
 Grabamos la página. Así es como nos está quedando:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-12-sidebar-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-12-sidebar-03.png)
 
 ## Creando la plantilla para la práctica P0
 
@@ -213,11 +213,11 @@ Vamos a dejar indicado en el **borrador** de la página principal TODO lo que no
 
 **Editamos** la página principal y hacemos **copy&paste** de las especificaciones, y las ponemos como una lista de items. La barra lateral ya está hecha (a falta de los enlaces) por lo que no la ponemos
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-13-plantilla-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-13-plantilla-01.png)
 
 **Guardamos** la página. Así es como nos ha quedado el **borrador**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L02/wiki-13-plantilla-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-13-plantilla-02.png)
 
 
 ## Actividades NO guiadas
@@ -226,7 +226,7 @@ Ya tienes todo lo necesario para **completar la página principal** de tu wiki. 
 
 ## Resumen de tareas a realizar
 
-- [ ] Crear una **wiki** en tu repositorio **2020-2021-LTAW-Practias**
+- [ ] Crear una **wiki** en tu repositorio **LTAW-Practias**
 - [ ] Haz un borrador de la página principal con todo lo que debe tener (según las especificaciones)
 - [ ] Haz los ejemplos de esta sesión para aprender a manejar la wiki
 - [ ] ¡Haz la wiki!
