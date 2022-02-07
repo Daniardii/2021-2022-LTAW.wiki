@@ -162,11 +162,11 @@ En la **izquierda** están los comentarios de los cambios (por defecto, nos aña
 
 En la **URL** que aparece en el navegador podemos ver si estamos accediendo a la última versión o bien a alguna anterior. Por ejemplo, la URL de la primera versión es:
 
-[https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633](https://github.com/Obijuan/2020-2021-LTAW-Practicas/wiki/Home/1f5040f8fa9ca26267918372c438c90c12a8d633)
+[https://github.com/Obijuan/LTAW-Practicas/wiki/Home/e4815986f0b199b165812dd688b41f90577bc94b](https://github.com/Obijuan/LTAW-Practicas/wiki/Home/e4815986f0b199b165812dd688b41f90577bc94b)
 
 Mientras que la **última versión** de la **página principal** estará siempre en esta URL:
 
-[https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki](https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki)
+[https://github.com/Obijuan/LTAW-Practicas/wiki](https://github.com/Obijuan/LTAW-Practicas/wiki)
  
 ## Colocando una imagen de prueba
 
