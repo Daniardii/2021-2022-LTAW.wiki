@@ -40,6 +40,12 @@
 * [Alisson Josehp Guanga Olalla](https://github.com/alisson-go)
 * [Lourdes Lozano](https://github.com/LourdesLozano)  
 * [Jorge Barrado Vicente](https://github.com/jorgebarrado)  
+* [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  
+* [Nirtika Kandel](https://github.com/nirtika)  
+
+## Erasmus
+* Thalía García Pineda
+* Alejandro Fernández Pérez
 
 # Cursos anteriores
 
