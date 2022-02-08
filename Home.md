@@ -42,10 +42,20 @@
 * [Jorge Barrado Vicente](https://github.com/jorgebarrado)  
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto)  
 * [Nirtika Kandel](https://github.com/nirtika)  
+* [Sergio Martin Corchon](https://github.com/sergiomc95)  
+* [Alvaro García Munera](https://github.com/alvarogmunera)  
 
 ## Erasmus
 * Thalía García Pineda
 * Alejandro Fernández Pérez
+
+## Sin Noticias
+* Víctor Correa Ruiz
+* Jose Manuel Bonoko
+* Alvaro Delgado Monteagudo
+* Roberto Ramos Castro
+* Lucía Mezquita Armero
+* Lucía Hernanz
 
 # Cursos anteriores
 
