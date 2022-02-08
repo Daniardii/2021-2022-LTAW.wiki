@@ -46,6 +46,10 @@
 * [Enlaces](#enlaces)
 
 
+## Introducción
+
+TODO
+
 ## Servidor Web
 
 Un **servidor web** es una aplicación que procesa **peticiones HTTP** y genera sus correspondientes **respuestas**. Es decir, que los clientes le piden "cosas" al servidor, y este se las da (si las tiene). En caso de no poder atender a la solicitud se devuelve un código de error
