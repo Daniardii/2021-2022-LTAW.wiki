@@ -559,7 +559,7 @@ Estos son algunos de los **módulos disponibles**:
 * **url**: Analizar y procesar URLs
 * **os**: Métodos y propiedades relativas al sistema operativo usado
 
-La documentación de todos los módulos está disponible [en esta página de documentación de nodejs](https://nodejs.org/dist/latest-v14.x/docs/api/)
+La documentación de todos los módulos está disponible [en esta página de documentación de nodejs](https://nodejs.org/dist/latest-v16.x/docs/api/index.html)
 
 ## Módulo http
 
