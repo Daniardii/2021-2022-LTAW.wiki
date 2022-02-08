@@ -933,6 +933,5 @@ Los textos que comienzan por `*` son información general. Con el símbolo `>` s
 # Enlaces
 
 * [Documentación de Node.js. Muchos ejemplos](https://nodejs.dev/learn)
-* [Lenguaje de marcado](https://es.wikipedia.org/wiki/Lenguaje_de_marcado). Wikipedia
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
