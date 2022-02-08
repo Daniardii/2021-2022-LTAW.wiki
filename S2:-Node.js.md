@@ -1,9 +1,9 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/Portada/Portada.png)
 
 # Sesión 2: Node.js
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 22-Febrero-2021 
+* **Fecha**: Martes, 8-Febrero-2022 
 * **Objetivos de la sesión**:
   * Entender el funcionamiento de un servidor web
   * Repaso del protocolo HTTP
