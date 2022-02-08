@@ -570,7 +570,7 @@ const http = require('http');
 ```
 
 * **Documentación**:
-  * [API del módulo](https://nodejs.org/dist/latest-v14.x/docs/api/http.html)
+  * [API del módulo](https://nodejs.org/dist/latest-v16.x/docs/api/http.html)
   * [Guía del módulo http](https://nodejs.dev/learn/the-nodejs-http-module)
 
 
