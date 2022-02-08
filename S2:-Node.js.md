@@ -49,7 +49,10 @@
 
 ## Introducción
 
-TODO
+En la asignatura de LTAW nos vamos a centrar en la ***programación del Back-end**: estamos en el lado del **Servidor**. Los servidores de producción deben ser **altamente escalabres**: tienen que ser capaces de **atender a cientos de miles de peticiones** en el menor tiempo posible
+
+Una forma de programar estas aplicaciones es con **Nodejs**. En esta sesión aprenderemos los conceptos básicos para programar nuestro primer **servidor web** usando Node. Para ello hay que entender (o refrescar) los conceptos involucrados en el camino: Funcionamiento del **Protocolo HTTP**, introducción a la **programación asíncrona** y repaso del lenguaje de programación **Javascript**, que es el que usa Node.js  
+
 
 ## Servidor Web
 
