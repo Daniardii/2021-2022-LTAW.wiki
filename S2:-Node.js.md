@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/Portada/Portada.png)
 
 # Sesión 2: Node.js
 
