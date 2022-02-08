@@ -63,11 +63,11 @@ Hay **3 operaciones** que realiza el servidor:
 * **Obtener el recurso**. A partir del **nombre del recurso** el servidor debe obtenerlo. Este recurso puede ser una **página web** contenida en un **fichero**, una **imagen**, un **vídeo**, etc. Típicamente los recursos se encontrarán almacenados en el **disco duro**. El servidor tendrá que acceder al **sistema de ficheros** de la máquina para obtenerlo
 * **Generar el mensaje de respuesta** y **enviarlo de vuelta** al cliente. Este mensaje se debe construir según la especificación indicada en HTTP. Habrá que incluir las **cabeceras necesarias**, el estado de la petición (ok, error, etc...) y la información pedida en el cuerpo del mensaje
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/webserver-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/webserver-02.png)
 
 Aunque para entender el funcionamiento estamos utilizando **1 cliente**, en realidad un **servidor real** debe atender **miles o decenas de miles de peticiones** de clientes. Y esto es lo que hace que implementar un servidor sea complicado
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/webserver-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/webserver-03.png)
 
 Los clientes con.... **¡¡Un enjambre!!** 😱️ 😱️
 
@@ -102,7 +102,7 @@ contenido_3 = leer_fichero('fichero3.html');
 
 El acceso al **sistema de ficheros**, para leer o escribir un fichero es una **operación de entrada/salida**, y es una **operación lenta** en comparación con la velocidad con la que el procesador ejecuta instrucciones. En este código primero se lee el `fichero1.html`, y se queda esperando hasta que la operación se termina. Luego se pasa a la siguiente línea: leer el `fichero2.html`, y se queda esperando a que termine. Por último se lee el último fichero: `fichero3.html`
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/nodejs-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/nodejs-01.png)
 
 Con este paradigma de programa síncrona **tenemos garantizado el orden** en el que se ejecutan las operaciones. Así, en este ejemplo, sabemos que **los ficheros se leen SIEMPRE en este orden**: `fichero1.html`, `fichero2.html` y `fichero3.html`
 
@@ -122,7 +122,7 @@ imprimir_mensaje("Mensaje 1")
 
 Al ejecutarse la primera instrucción se está diciendo: "Comienza la lectura del fichero fichero1.html. Cuando termines, me avisas, ejecutando la función callback1". Tras ello se pasa a ejecutar la siguiente línea, donde se hace lo mismo: se comienza la operación de lectura de fichero2.html y se indica que al terminar se ejecute la función callback2. Y lo mismo con el último fichero
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/nodejs-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/nodejs-02.png)
 
 
 La **ventaja** de esto es que mientras se están **leyendo los ficheros en paralelo**, se puede seguir ejecutando código de mi aplicación. El precio a pagar es que ahora **NO sabemos** en **qué orden se van a leer los ficheros**. Sí sabemos el orden en el que han comenzado las tareas de lectura, pero NO en qué orden terminan
@@ -148,7 +148,7 @@ La **comunicación** entre el **cliente** y el **servidor** se realiza a través
 
 La conversación la **inicia** siempre el **cliente**. El **formato** de ambos tipos de mensajes es el **mismo**. Son mensajes de texto organizados en líneas. Cada línea termina en el carácter de salto de línea '\n'. Las primeras líneas forman la **cabeza**, luego hay una **línea en blanco** y finalmente el **cuerpo**, que es **opcional**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-01.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/src/http-01.svg)
 
 La primera línea del **mensaje de solicitud** contiene el **tipo de solicitud** (método), el **nombre del recurso** solicitado y la **versión** del protocolo usado. Las siguientes líneas son las **cabeceras**: una lista de pares **Nombre: valor**, separados por dos puntos
 
@@ -160,7 +160,7 @@ Hay **3 métodos**:
 
 Este es un **ejemplo** de un **mensaje de solicitud** en el que se pide el **recurso raiz** (/) usando el **método GET**. El mensaje no tiene cuerpo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-02.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/src/http-02.svg)
 
 Este es un ejemplo de un **mensaje de respuesta**. Es el mensaje generado por la solicitud anterior. La **primera línea** también es especial: contiene el **resultado de la solitid**: un **código** que indica qué ha pasado
 
@@ -170,7 +170,7 @@ Estos son algunos ejemplos de códigos:
 * **404**: Not Found. El recurso pedido no está disponible en el servidor
 * **304**: Not modified. El recurso pedido no ha cambiado desde la última vez
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/src/http-03.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/src/http-03.svg)
 
 Tras la línea en blanco el mensaje de respuesta contiene el **código html**. El cliente sabe que esta información es un fichero HTML porque se indica en la cabecera **Content-Type**
 
@@ -182,7 +182,7 @@ Vamos a recordar algunos **ejemplos básicos** en Javascript, pero ahora ejecut�
 
 Los **ejemplos** se pueden probar directamente desde la **línea de comandos** de nuestro sistema operativo. Pero, desde **VSCode** podemos abrir muy fácilmente **un termimal de línea de comandos** pinchando con el botón derecho sobre la carpeta dodne estén los ejemplos, y luego en la opción **Open in integrated Terminal**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-01.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-01.gif)
 
 Desde ese terminal no hay más que escribir `node` seguido del nombre de nuestro programa
 
@@ -203,7 +203,7 @@ console.log("¡Hola Mundo!");
 
 Al ejecutarlo desde **vSCode** esto es lo que se obtiene:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-02.png)
 
 Y este es el **comando** usado en la terminal
 
@@ -236,7 +236,7 @@ console.log("Variable n: " + n);
 
 Esta es la ejecución desde **VSCode**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-03.png)
 
 Y este el comando en la **terminal**:
 
@@ -265,7 +265,7 @@ for (i = 0; i < N; i++) {
 ```
 Esta es la ejecución desde **VSCode**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-04.png)
 
 Y este es el comando desde la **terminal**:
 
@@ -331,11 +331,11 @@ console.log("Valor: " + valor);
 
 Todas las **variables** que se definen en **VSCode** se pueden ver en el menú lateral **OUTLINE**, junto a su estructura. Así, podemos ver cómo la variable objeto1 tiene efectivamente 3 propiedades. También vemos dos variables adicionales: `valor` y `nombre`
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-05.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-05.png)
 
 Esto es lo que obtenemos al ejecutarlo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-06.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-06.png)
 
 Para obtener **nuevas variables** a partir de las **propiedades** se puede hacer de varias formas. En el ejemplo vemos esta línea:
 
@@ -375,7 +375,7 @@ La **propiedad length** de los arrays nos indica el número de elementos que tot
 
 Aquí vemos el resultado de su ejecución
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-07.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-07.png)
 
 ### Ejemplo 6: Funciones
 
@@ -426,11 +426,11 @@ a.f5()
 ```
 En el menú **OUTLINE** vemos las 5 funciones definidas. Hay dos, mi_funcion2 y mi_funcion3, que en realidad son variables que referencian a una función. Pero a todos los efectos se comportan como una función:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-08.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-08.png)
 
 Esto es lo que vemos al ejecutar el ejemplo:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-09.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-09.png)
 
 ### Ejemplo 7: Paso de parámetros
 
@@ -485,7 +485,7 @@ La última llamada se utiliza muchísimo. Se la pasa a call() una **función**, 
 
 Este es el resultado de la **ejecución**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/examples-10.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/examples-10.png)
 
 ## Temporizadores
 
@@ -535,7 +535,7 @@ setTimeout( ()=> {
 ```
 Este es el resultado al **ejecutarlo**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/timer-01.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/timer-01.gif)
 
 ## Módulos de node.js
 
@@ -573,7 +573,7 @@ const http = require('http');
 
 Si importamos el módulo desde **VSCode**, al escribir `http` y poner un punto (`.`), nos aparecerán **todos los elementos disponibles** en el módulo http
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/http-01.png)
 
 ### Creando el servidor: http.createServer()
 
@@ -662,7 +662,7 @@ server.listen(8080);
 ```
 En esta **animación** se muestra su funcionamiento:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-01.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/server-01.gif)
 
 Una vez arrancado el servidor, no ocurre nada. Se queda a la espera de conexiones. Desde el navegador lanzamos una petición. Nos conectamos la URL: `http://127.0.0.1:8080/`, que significa: "Conéctate al puerto 8080 de tu propia máquina"
 
@@ -678,7 +678,7 @@ Las peticiones las estamos haciendo con el navegador, pero se pueden hacer direc
 
 Curl es especialmente útil para **automatizar** la prueba de servidores
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-02.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/server-02.gif)
 
 El comando que se está ejecutando es este:
 
@@ -721,7 +721,7 @@ console.log("Servidor activado. Escuchando en puerto: " + PUERTO);
 ```
 Y en esta **animación** se muestra en funcionamiento. Usamos `curl` para lanzar las peticiones
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-03.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/server-03.gif)
 
 ### Servidor 3: Definiendo el callback en createServer
 
@@ -787,7 +787,7 @@ El mensaje de respuesta de este servidor en realidad es incompleto: no hemos añ
 
 En esta **animación** se muestra su funcionamiento. Ahora ya sí funciona correctamente la petición que realiza el **navegador**, y nos muestra el **mensaje recibido en la pantalla**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/server-04.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/server-04.gif)
 
 Cuando el servidor está lanzado y realizamos la petición, aparece el mensaje que devuelve el Happy server. Cada vez que se recarga la página observamos que aparece una petición nueva. Si **paramos** el servidor (Ctrl-C) y **recargamos** la página, vemos que nos sale un **mensaje de error**
 
@@ -844,13 +844,13 @@ También podemos hacer pruebas accediendo al **servidor web** desde **otro dispo
 
 Desde ubuntu puedes ver tu IP desde el menú de configuración general (Settings), en la opción de **Network**. Pincha en el **icono del engranaje** situado en la parte derecha de tu **interfaz de red** (en mi caso es PC Ethernet porque estoy conectado por cable)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/http-02.png)
 
 También lo puedes ver desde la **línea de comandos** usando `ifconfig` o `ip address`
 
 Desde el **navegador** del **teléfono móvil** debes poner tu dirección IP y el puerto al que conectarse. En mi caso es: `192.168.1.64:8080`
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/http-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/http-03.png)
 
 ## Analizando el protocolo http
 
@@ -862,29 +862,29 @@ Todos los navegadores tienen herramientas para **desarrollar aplicaciones web** 
 
 Partimos del *servidor web lanzado** (servidor 5). Desde el navegador nos conectamos a la URL: `http://127.0.0.1:8080/`. Accdedemos a la **herramienta Network** a través del menú de la esquina superior derecha, y luego vamos a **Web developer**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/tool-01.png)
 
 Ahí pinchamos en **Network**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/tool-02.png)
 
 Nos aparece la herramienta de **Network**, que inicialmente no tiene información. Activamos la casilla **Disable Cache** para **deshabilitar la caché** y que todas las peticiones se realicen al servidor (de lo contrario no las hace porque ya tiene la información previamente almacenada)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/tool-03.png)
 
 Iniciamos la captura **recargando** la página. Nos aparece la información sobre las peticiones. Se han realizado en total **2 peticiones**. El número lo vemos en la parte inferior izquieda
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/tool-04.png)
 
 Las peticiones nos aparecen ordenadas por filas. En la primera fila está la petición que hemos hecho nosotros. Se está solicitando el recurso principal `/` al servidor web situado en `127.0.0.1:8080`. En la parte izquierda vemos que el resultado de esta petición es correcta (OK, código 200). También vemos que el tipo de datos de la respuesta es **plain** (que significa texto plano)
 
 Si pinchamos en la primera fila obtenemos **más información** sobre los mensajes:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-05.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/tool-05.png)
 
 Por defecto se abre en la pestaña **Headers**. Vemos que se trata del **método GET**. También vemos las **cabeceras** tanto de la respuesta como de la solicitud. Pinchando en GET podemos desplegarlo y obtener más información. Y pichando en **RAW** vemos las cabeceras tal cual son, sin procesar. Esto es muy útil para entender el protocolo HTTP y ver exactametne qué cabeceras envía el navegador y cuáles nuestro servidor
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S02/tool-06.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/tool-06.png)
 
 En las cabeceras del mensaje de respuesta vemos la que hemos activamo: `Content-Type`, y comprobamos que efectivamente tiene el tipo `text/plain`
 
