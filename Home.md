@@ -44,6 +44,8 @@
 * [Nirtika Kandel](https://github.com/nirtika)  
 * [Sergio Martin Corchon](https://github.com/sergiomc95)  
 * [Alvaro García Munera](https://github.com/alvarogmunera)  
+* [Jose Manuel Bonoko](https://github.com/JoseBonoko) (Retraso de 2 días)
+* [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras) (Retraso de 1 día)
 
 ## Erasmus
 * Thalía García Pineda
@@ -51,8 +53,6 @@
 
 ## Sin Noticias
 * Víctor Correa Ruiz
-* Jose Manuel Bonoko
-* Alvaro Delgado Monteagudo
 * Roberto Ramos Castro
 * Lucía Mezquita Armero
 * Lucía Hernanz
