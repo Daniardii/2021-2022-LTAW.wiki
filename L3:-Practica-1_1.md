@@ -60,7 +60,7 @@ Una mejora que se propone es la siguiente:
 
 ## Puesta en marcha de Nodejs
 
-**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **14.15.5**
+**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **16.14.0**
 
 Desde **Ubuntu 20.04** lo puedes instalar con los siguientes comandos:
 
@@ -73,7 +73,7 @@ sudo apt install curl
 * Instala *Nodejs*:
 
 ```
-curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
