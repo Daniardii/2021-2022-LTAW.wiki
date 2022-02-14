@@ -42,11 +42,11 @@
 
 ## Introducción
 
-En Node.js hay una serie de **módulos** que nos facilitan mucho la tarea de **escribir los servidores**. Recordamos de la sesión anteriore que las tareas que realiza el servidor son:
+En Node.js hay una serie de **módulos** que nos facilitan mucho la tarea de **escribir los servidores**. Recordamos de la sesión anterior que las tareas que realiza el servidor son:
 
-* Obtener el nombre del recurso solicitado por el cliente
-* Acceder al recurso
-* Generar el mensaje de respuesta
+* **Obtener el nombre del recurso** solicitado por el cliente
+* **Acceder al recurso**
+* **Generar** el mensaje de respuesta
 
 En esta sesión veremos **tres módulos**: **url**, para trabajar con URLs, **http** para analizar los mensajes y generar las respuestas y por último **fs** para acceder a los ficheros del sistema de archivos
 
