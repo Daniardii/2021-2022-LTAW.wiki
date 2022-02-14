@@ -3,7 +3,7 @@
 # Sesión Laboratorio 5: Práctica 2-1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 16 de Febrero de 2021
+* **Fecha**: Lunes, 28 de Febrero de 2022
 * **Objetivos de la sesión**: 
   * Enunciado práctica 2
   * Practicar con JSON desde node
