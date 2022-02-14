@@ -48,9 +48,12 @@ En Node.js hay una serie de **módulos** que nos facilitan mucho la tarea de **e
 * **Acceder al recurso**
 * **Generar** el mensaje de respuesta
 
-En esta sesión veremos **tres módulos**: **url**, para trabajar con URLs, **http** para analizar los mensajes y generar las respuestas y por último **fs** para acceder a los ficheros del sistema de archivos
+En esta sesión veremos **tres módulos** incluidos en nodejs:
+* **url**: para trabajar con URLs
+* **http**: para analizar los mensajes y generar las respuestas
+* **fs**: para acceder a los ficheros del sistema de archivos
 
-Con estos módulos ya se pueden realizar la p**ráctica 1**
+Con estos módulos ya se pueden realizar la **práctica 1** completa
 
 ## Módulo URL
 
