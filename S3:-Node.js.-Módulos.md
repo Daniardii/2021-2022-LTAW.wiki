@@ -509,7 +509,7 @@ MENSAJE C
 
 Los mensajes E y F son **los primeros** que se aparecen al lanzar el servidor, y se imprimen en orden.  Primero se crea el servidor con createServer. Después se imprime el **mensaje E**. A continuación se pone el servidor en modo escucha, esperando a recibir peticiones. En paralelo se escrie el **mensaje F**
 
-Ahora, cuando llega la petición se llama a la función de retrollamda y se imprime el **mensaje A**. Se establecen dos funciones de retrollamada adicionales, asociadas a los eventos data y end, pero NO SE EJECUTAN. Node sigue ejecutando instrucciones hasta llegar a la impresión del **mensaje D **y se queda esperando a que ocurra algún evento
+Ahora, cuando llega la petición se llama a la función de retrollamda y se imprime el **mensaje A**. Se establecen dos funciones de retrollamada adicionales, asociadas a los eventos data y end, pero NO SE EJECUTAN. Node sigue ejecutando instrucciones hasta llegar a la impresión del **mensaje D** y se queda esperando a que ocurra algún evento
 
 La petición no tiene cuerpo, por lo que se genera el evento end y se imprime el **mensaje D**
 
