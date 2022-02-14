@@ -212,7 +212,7 @@ console.log("  * Fragmento: " + myURL.hash);
 
 Al **ejecutarlo** obtenemos esto
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-07.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/url-07.png)
 
 La información que se imprime en la **consola** es esta:
 
@@ -251,7 +251,7 @@ const http = require('http');
 
 Los **mensajes de solicitud** son **objetos** que pertenecen a la **clase** [http.IncomingMessage](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_incomingmessage). Al recibir un **mensaje de solicitud**, el **módulo http** nos da **acceso al objeto** que contiene el mensaje. Tìpicamente este objeto los llamamos **req**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-req-01.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-req-01.svg)
 
 El **acceso** a cada parte del mensaje se realiza mediante estos **métodos**:
 
@@ -372,7 +372,7 @@ $
 ```
 En el **lado del servidor** obtenemos esto:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-01.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-01.png)
 
 Aquí vemos la salida con más detalle:
 
@@ -534,7 +534,7 @@ Al llegar la petición se imprime primero el **mensaje A** y después el **mensa
 
 Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_serverresponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-res-01.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-res-01.svg)
 
 **Añadimos información** al mensaje de respuesta con estos **métodos**: 
 
@@ -628,7 +628,7 @@ console.log("Ejemplo 5. Angry server!. Escuchando en puerto: " + PUERTO);
 
 El navegador no hace nada diferente. Recibe el código de respuesta y **muestra la información que le envía el servidor**. Cada servicio web suele tener su própia página de error. Si nos conectamos al **Angry server** desde la herramienta **Network** vemos que efectivamente las peticiones realizadas fallan:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-02.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-02.png)
 
 Cada servicio web suele tener su própia página de error. Por ejemplo si nos conectamos a github a [esta URL](https://github.com/trolface):
 
@@ -637,7 +637,7 @@ https://github.com/trolface
 ```
 nos sale una página de error como esta
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-03.png)
 
 ### Más ejemplos de servidores
 
@@ -685,7 +685,7 @@ console.log("Ejemplo 6. Happy Server HTML!. Escuchando en puerto: " + PUERTO);
 ```
 Si lo probamos desde el **navegador** veremos que nos aparece una pantalla como esta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-04.png)
 
 Y si lo probamos con Curl vemos el texto HTML en la consola:
 
@@ -708,7 +708,7 @@ $ curl  127.0.0.1:8080
 
 Y por supuesto lo podemos probar desde nuestro **teléfono móvil**. Veremos una cosa así:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-05.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-05.png)
 
 #### Ejemplo 7: Página principal y página de error
 
@@ -795,7 +795,7 @@ Si se trata de un recurso **diferente al raiz** se actualizan las variables con 
 
 En esta **animación** lo vemos en funcionamiento. Primero se accede a la **página principal**, luego a otro recurso y después otra vez a la página pricipal
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/http-06.gif)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/http-06.gif)
 
 ## Módulo fs
 
