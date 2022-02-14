@@ -87,7 +87,7 @@ Sin embargo, la  **clase URL** se usa tanto que es directamente visible desde nu
 
 Una URL está formada por la **unión** de diferentes **campos**. En esta figura se muestra una URL de ejemplo y el nombre que reciben los campos
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-01.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/url-01.svg)
 
 Se denomina **origen** a la primera parte de la URL, que comprende el protocolo, el nombre de la máquina y el puerto. A continuación viene el **recurso** y después el **fragmento**
 
@@ -117,7 +117,7 @@ https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#
 
 Esta otra URL es un enlace a un [Vídeo de Youtube](https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-03.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/url-03.png)
 
 La URL completa es esta
 
@@ -136,7 +136,7 @@ La búsqueda son todos los caracteres que hay a continuación del carácter `?`.
 
 Este es un ejemplo de una URL de Amazon: [Cubo de Rubik en amazon](https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-04.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/url-04.png)
 
 La URL completa es muy larga:  
 
@@ -164,13 +164,13 @@ console.log(myURL);
 ```
 En ete ejemplo se está **construyendo una URL** con muchos campos. Un vez creado el objeto myURL se imprime en la consola y esto es lo que aparece:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-05.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/url-05.png)
 
 ### Métodos de acceso al objeto URL
 
 Una vez que tenemos un **objeto url**, accedemos a todos sus campos de la manera indicada en este figura
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-06.svg)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/url-06.svg)
 
 ### Ejemplo 1: Imprimiendo los campos de una URL
 
