@@ -5,8 +5,8 @@
 * **Grado**: [Ingeniería en Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 * **Curso**: 4
 * **Cuatrimestre**: 2Q
-* **Laboratorio**: Lunes, de 13 a 15h. Laboratorio **L3.203**
-* **Teoría**: Martes, de 11 a 13h. Laboratorio **L3.203** 
+* **Laboratorio**: Lunes, de 11 a 13h. Laboratorio **L3.203**
+* **Teoría**: Martes, de 13 a 15h. Laboratorio **L3.203** 
 * **Créditos**: 6
 * **Descripción**: Estudiar el campo de los servicios multimedia a través de Internet, centrándonos en las **tecnologías de servidor**: Nodejs, websockets, AJAX, electron, aframe...
 
