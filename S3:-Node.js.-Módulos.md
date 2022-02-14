@@ -103,7 +103,7 @@ Vamos a ver algunos ejemplos URLs que tienen todos estos campos. Las URLS cambia
 
 * **Ejemplo 1**
 
-Este es un ejemplo de URL que contiene un fragmento. Es el link para acceder a la [sección del módulo http](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http) de esta página
+Este es un ejemplo de URL que contiene un fragmento. Es el link para acceder a la [sección del módulo http](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-HTTP) de esta página
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S03/images/url-02.png)
 
