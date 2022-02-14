@@ -34,7 +34,7 @@ En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) 
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L03/intro-01.jpg)
 
-Esta es una captura de la **tienda** realizada por [Ana Poveda](https://github.com/anapgh) en el curso 2019-2020
+Esta es una captura de la **tienda** realizada por [Ana Poveda](https://github.com/anapgh) en el curso 2020-2021
 
 ## Práctica 1 (ESPECIFICACIONES)
 
