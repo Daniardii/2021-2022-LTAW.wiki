@@ -46,14 +46,14 @@
 * [Alvaro García Munera](https://github.com/alvarogmunera)  
 * [Jose Manuel Bonoko](https://github.com/JoseBonoko) (Retraso de 2 días)
 * [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras) (Retraso de 1 día)
+* [Víctor Correa Ruiz](https://github.com/victor4correa)  (Retraso de 6 días. No cumple especificaciones de envío)  
+* [Roberto Ramos Castro](https://github.com/Rober2017urjc) (Retraso de 6 días)  
 
 ## Erasmus
 * Thalía García Pineda
 * Alejandro Fernández Pérez
 
 ## Sin Noticias
-* Víctor Correa Ruiz
-* Roberto Ramos Castro
 * Lucía Mezquita Armero
 * Lucía Hernanz
 
