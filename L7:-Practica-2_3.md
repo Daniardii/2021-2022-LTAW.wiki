@@ -31,7 +31,7 @@ Te propongo las siguientes actividades:
 
 ### Ejercicio 1: Practicas con peticiones AJAX
 
-Haz los ejemplos del 1 al 5 de la [Sesión 7: Peticiones AJAX](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX). Súbelos a la **carpeta P2/S7** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender **cómo funcionan las peticiones AJAX** y distinguir bien todos los actores implicados en ello
+Haz los ejemplos del 1 al 5 de la [Sesión 7: Peticiones AJAX](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S7:-Peticiones-AJAX). Súbelos a la **carpeta P2/S7** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender **cómo funcionan las peticiones AJAX** y distinguir bien todos los actores implicados en ello
 
 ### Ejercicio 2: Implementa la caja de búsqueda en tu tienda
 
@@ -43,7 +43,7 @@ Con todo lo que llevamos hasta ahora ya puedes terminar una **primera versión d
 
 ## Resumen de tareas a realizar
 
-- [ ] Ejemplos 1-5 de la [Sesión 7: Peticiones AJAX](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S7:-Peticiones-AJAX). Súbelos a la **carpeta P2/S7**
+- [ ] Ejemplos 1-5 de la [Sesión 7: Peticiones AJAX](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S7:-Peticiones-AJAX). Súbelos a la **carpeta P2/S7**
 - [ ] Implementa la caja de búsqueda en tu tienda
 - [ ] Termina la primera versión de tu tienda. Céntrate en el back-end
 
