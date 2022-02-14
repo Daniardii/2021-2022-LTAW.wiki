@@ -1,9 +1,9 @@
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/S04/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S04/Portada/Portada.png)
 
 # Sesión 4: XML
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 8-Marzo-2021 
+* **Fecha**: Martes, 22-Febrero-2022 
 * **Objetivos de la sesión**:
   * Aprender sobre XML
   * Saber entender y usar archivos XML a nivel práctico
