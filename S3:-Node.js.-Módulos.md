@@ -63,7 +63,7 @@ El [módulo URL](https://nodejs.org/docs/latest-v14.x/api/url.html) contiene **u
 const url = require('url');
 ```
 
-En la **variable url** tenemos acceso a todos los elementos definidos. Sin embargo, lo que más se usa es la clase URL que es la que me permite crear objetos de tipo URL, con los que trabajar. Accedemos a esa clase de esta forma:
+En la **variable url** tenemos acceso a todos los elementos definidos. Sin embargo, lo que más se usa es la **clase URL** que es la que me permite crear **objetos de tipo URL**, con los que trabajar. Accedemos a esa clase de esta forma:
 
 ```node
 const URL = url.URL;
