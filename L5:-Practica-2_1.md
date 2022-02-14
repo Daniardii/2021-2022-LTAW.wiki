@@ -47,7 +47,7 @@ Esta es la captura de la tienda realizada por [Elena María del Río](https://gi
 
 ## Práctica 2 (ESPECIFIACIONES)
 
-Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados. Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2. Si haces mejoras, índicalas explícitamente en la documentación
+Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados. Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2. Si haces mejoras, índicalas explícitamente en la documentación. El servidor debe atender las peticiones en el **puerto 9090**
 
 ### Base de datos en fichero JSON
 
