@@ -29,7 +29,7 @@ En esta práctica vamos a programar una **aplicación Web de Chat**, utilizando 
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L09/Images/Chat-01.png)
 
-Este es el chat que realizó [Maria Guadaño](https://github.com/mariagn95/2019-2020-LTAW-Practicas/tree/master/P4) en el curso 2019-2020
+Este es el chat que realizó [Yolanda Lillo](https://github.com/yolandalillo/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3) en el curso 2020-2021
 
 ## Práctica 3 (ESPECIFIACIONES)
 
