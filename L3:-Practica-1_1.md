@@ -113,11 +113,13 @@ Usa el servidor 5 para analizar los mensajes de solicitud y respuesta con la her
 
 ## Resumen de tareas a realizar
 
-- [ ] Instala node 14.5.5
+- [ ] Instala node 16.14.0
 - [ ] Prueba los ejemplos de repaso de javascript
 - [ ] Prueba el ejemplo del temporizador
 - [ ] Prueba los ejemplos de servidores web, desde el 1 hasta el 5
 - [ ] Usa la herramienta Network del navegador
+- [ ] Piensa sobre cómo tiene que ser el servidor pedido en tu práctica
+- [ ] Comienza con la estructura básica del servidor de la práctica P1
 
 ## Conclusiones
 
