@@ -47,7 +47,7 @@ Prácticas y sesiones de laboratorio
 * L12: Laboratorio puro. NO hay contenido nuevo 
 * L13: Laboratorio/Tutorias. No hay contenido nuevo
 
-# Examenes
+# EXAMENES
 
 ## Curso 2020-2021
 
