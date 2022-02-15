@@ -47,9 +47,9 @@ Prácticas y sesiones de laboratorio
 * L12: Laboratorio puro. NO hay contenido nuevo 
 * L13: Laboratorio/Tutorias. No hay contenido nuevo
 
-## Examenes
+# Examenes
 
-### Curso 2020-2021
+## Curso 2020-2021
 
 * [Parcial 1: 2021-03-23](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/Examen:-2021_03_23)  
 * [Parcial 2: 2021-05-19](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/Examen:-2021_05_19)  
