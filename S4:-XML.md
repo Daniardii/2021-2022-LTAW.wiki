@@ -48,7 +48,7 @@ Hoy aprenderemos otro: **XML**. Este lenguaje se usa más para **dar estructura 
 
 En la [sesión 1](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown) vimos los **lenguajes de marcado**, que nos permiten **establecer una estructura**. Aunque los llamamos lenguajes de marcado, son en realidad **metalenguajes**, ya que hablan sobre otro lenguaje
 
-El **lenguaje SGML** es un estándar industrial nos permite construir **nuestros propios** lenguajes de marcado. A partir del SGML se creó una versión simplificada, conocida como **XML** que ha sido estandarizada por el **W3C**
+El **lenguaje SGML** es un estándar industrial que nos permite construir **nuestros propios** lenguajes de marcado. A partir del SGML se creó una versión simplificada, conocida como **XML** que ha sido estandarizada por el **W3C**
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S04/images/xml-intro-01.svg)
 
