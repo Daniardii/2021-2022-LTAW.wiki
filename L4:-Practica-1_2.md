@@ -51,7 +51,7 @@ Prueba los ejemplos descrito en la sesión de teoría: [Módulo fs](https://gith
 
 ## Conclusiones
 
-Tras finalizar la práctica P1-2, deberías tener los conocimientos suficientes para hacer el seridor web pedido, y ser capaz de encontrar la información adiconal necesario para completarlo (en la documentación de node)
+Tras finalizar la práctica P1-2, deberías tener los conocimientos suficientes para hacer el seridor web pedido, y ser capaz de encontrar la información adiconal necesaria para completarlo (en la documentación de node)
 
 # Autores
 
