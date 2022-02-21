@@ -149,7 +149,7 @@ Para escribir documentos XML **no hace falta** definir su gramática. Simplement
 
 #### Ejemplo 1: Mi primer documento XML
 
-Este es nuestro primero ejemplo. Es un documento **sintáxticamente correcto** (bien formado), pero como **NO se ha definido su gramática** las herrammientas automáticas no pueden saber si es un documento válido o no
+Este es nuestro primero ejemplo. Es un documento **sintáxticamente correcto** (bien formado), pero como **NO se ha definido su gramática** las herramientas automáticas no pueden saber si es un documento válido o no
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
