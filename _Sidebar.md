@@ -6,7 +6,7 @@
 * [S1: Lenguajes de marcado. Markdown](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)  
 * [S2: Node.js](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S2:-Node.js)  
 * [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)  
-* [S4: XML](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S4:-XML) (22-Feb-2022)   
+* [S4: XML](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S4:-XML)     
 * [S5: JSON](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S5:-JSON) (28-Feb-2022)   
 * [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S6:-Formularios-y-Cookies)  (7-Mar-2022)
 * [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S7:-Peticiones-AJAX) (15-Mar-2022) 
