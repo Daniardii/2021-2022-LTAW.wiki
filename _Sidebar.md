@@ -8,11 +8,11 @@
 * [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)  
 * [S4: XML](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S4:-XML)     
 * [S5: JSON](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S5:-JSON) (28-Feb-2022)   
-* [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S6:-Formularios-y-Cookies)  (7-Mar-2022)
-* [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S7:-Peticiones-AJAX) (15-Mar-2022) 
-* [S8: NPM. Paquetes node.js](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js) (28-Mar-2022) 
-* [S9: Websockets](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S9:-Websockets)  (29-Mar-2022)
-* [S10: Electron](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S10:-Electron)  
+* [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S6:-Formularios-y-Cookies)  (14-Mar-2022)
+* [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S7:-Peticiones-AJAX) (21-Mar-2022) 
+* [S8: NPM. Paquetes node.js](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js) (29-Mar-2022) 
+* [S9: Websockets](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S9:-Websockets) (4-Abril-2022)  
+* [S10: Electron](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S10:-Electron) (19-Abril-2022)    
 * S11: A-frame 
 
 ### Soluciones
@@ -33,17 +33,17 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 2: Interacción cliente-servidor. Tienda mejorada
 * [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L5:-Practica-2_1)  (1-Marzo-2022)  
-* [L6: Login, carrito, pedidos](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L6:-Practica-2_2) (14-Marzo-2022)  
-* [L7: Búsquedas](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L7:-Practica-2_3)  (21-Mar-2022)
-* L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica (22-Mar-2022)
+* [L6: Login, carrito, pedidos](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L6:-Practica-2_2) (15-Marzo-2022)  
+* [L7: Búsquedas](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L7:-Practica-2_3)  (22-Mar-2022)
+* L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica (28-Mar-2022)
 
 ### Práctica 3: Websockets: Chat
-* [L9: Chat](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L9:-Practica-3_1)  (4-Abril-2022)
-* [L10: Chat](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L10:-Practica-3_2)  
+* [L9: Chat](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L9:-Practica-3_1)  (5-Abril-2022)  
+* [L10: Chat](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L10:-Practica-3_2) (25-Abril-2022)  
 
 ### Practica 4: Electron: Home Chat
 
-* [L11: Home chat](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L11:-Practica-4_1)  
+* [L11: Home chat](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L11:-Practica-4_1) (26-Abril-2022)    
 * L12: Laboratorio puro. NO hay contenido nuevo 
 * L13: Laboratorio/Tutorias. No hay contenido nuevo
 
