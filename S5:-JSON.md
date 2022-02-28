@@ -343,7 +343,7 @@ Las **principales diferencias** son:
 
 ## JSON y Javascript
 
-El **formato JSON** es un subconjunto de la forma en la que se crean **objetos literles en Javascript**. Veremos ejemplos de creación de objetos literales directament en javascript y luego leyéndolos de un fichero .json
+El **formato JSON** es un subconjunto de la forma en la que se crean **objetos literales en Javascript**. Veremos ejemplos de creación de objetos literales directamente en javascript y luego leyéndolos de un fichero .json
 
 ### Ejemplo 1: Elemento tienda
 
