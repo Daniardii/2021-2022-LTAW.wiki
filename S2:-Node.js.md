@@ -145,6 +145,8 @@ Lectura fichero1
 ```
 Como las lecturas de los ficheros llevan tiempo, primero se vería en la consola el mensaje `Mensaje 1`. A continuación termina la lectura del fichero 2 (y se llama a callback2), luego la del fichero 3 y por último la del fichero 1. El orden podría haber sido así porque el fichero 2 fuese el más corto, y el fichero 1 el más largo. Pero en general, el orden podría cambiar (tal vez alguno de los ficheros esté cacheado, y aunque sea de mayor tamaño, tardará menos).
 
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/meme-node-3.jpg)
+
 Con el paradigma de la programación asíncrona **NO SABEMOS el orden de ejecución** de las tareas. La único que tenemos garantizado es que se ejecutarán las **funciones de callback** cuando las tareas se **completen**
 
 ## Protocolo HTTP
