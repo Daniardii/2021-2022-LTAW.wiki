@@ -89,6 +89,9 @@ Para lograr que la **programación de los servidores web** sea más sencilla y s
 * Arquitectura orientada a **eventos**: La programación asíncrona se implementa mediante **funciones de callback()**
 * [Motor V8](https://es.wikipedia.org/wiki/V8_(Ingenieria_JavaScript)) de Google: Es el mismo motor javascript usado en Chrome. Permite que usemos el **mismo código javascript** tanto en el **cliente** como en el **servidor**
 
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/meme-node-2.jpg)
+
+
 ## Programación síncrona vs asíncrona
 
 La **programación** que utilizas normalmenete se denomina **programación síncrona**: Hasta que no termina de ejecutarse una instrucción no se pasa a la siguiente. Imaginemos que tu aplicación tiene que leer **tres ficheros independientes** que se encuentran en tu disco duro. Podrían ser, por ejemplo, las peticiones de 3 clientes.
