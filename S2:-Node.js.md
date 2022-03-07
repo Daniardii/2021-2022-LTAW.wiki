@@ -53,6 +53,8 @@ En la asignatura de LTAW nos vamos a centrar en la **programación del Back-end*
 
 Una forma de programar estas aplicaciones es con **Nodejs**. En esta sesión aprenderemos los conceptos básicos para programar nuestro primer **servidor web** usando Node. Para ello hay que entender (o refrescar) los conceptos involucrados en el camino: Funcionamiento del **Protocolo HTTP**, introducción a la **programación asíncrona** y repaso del lenguaje de programación **Javascript**, que es el que usa Node.js  
 
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S02/meme-node-1.jpg)
+
 
 ## Servidor Web
 
