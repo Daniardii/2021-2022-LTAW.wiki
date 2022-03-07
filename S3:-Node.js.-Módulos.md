@@ -53,6 +53,8 @@ En esta sesión veremos **tres módulos** incluidos en nodejs:
 * **http**: para analizar los mensajes y generar las respuestas
 * **fs**: para acceder a los ficheros del sistema de archivos
 
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S03/images/meme-node-01.jpg)
+
 Con estos módulos ya se pueden realizar la **práctica 1** completa
 
 ## Módulo URL
