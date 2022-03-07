@@ -5,7 +5,7 @@
 * **Fecha**: 
 * **Objetivos de la sesión**:
   * Aprender el funcionamiento de los formularios web
-  * Entender las Cookies su implementación
+  * Entender las Cookies y su implementación
   * Ejemplos de implementación de formularios y cookies en node.js
 
 ## Contenido
