@@ -450,7 +450,7 @@ Cookie: user=Chuck; cart=producto1
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S06/Images/cookie-03.svg)
 
-### Viendo las de cookies en el navegador
+### Viendo las cookies en el navegador
 
 Entre las herramientas del desarrollador disponibles en el navegador encontramos el **Storage Inspector** que nos permite ver todo lo que está almacenado en el Navegador. Entre otras cosas podemos ver las **cookies** que están actualmente **almacenadas** para **cada dominio**
 
