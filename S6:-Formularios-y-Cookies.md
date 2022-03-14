@@ -20,7 +20,7 @@
   * [Ejemplo 3: Procesando los datos recibidos](#ejemplo-3-procesando-los-datos-recibidos)  
 * [Cookies](#cookies)  
   * [Sintáxis de las cookies](#sint%C3%A1xis-de-las-cookies)  
-  * [Viendo las Cookies en el navegador](#viendo-las-de-cookies-en-el-navegador)  
+  * [Viendo las Cookies en el navegador](#viendo-las-cookies-en-el-navegador)  
   * [Usando Cookies en Node.js](#usando-cookies-en-nodejs)
     * [Ejemplo 4: Mostrando la Cookie recibida](#ejemplo-4-mostrando-la-cookie-recibida)  
     * [Ejemplo 5: Página de saludo](#ejemplo-5-p%C3%A1gina-de-saludo)  
